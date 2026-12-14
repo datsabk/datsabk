@@ -6,8 +6,10 @@ Website: [https://abhishekkothari.in](https://abhishekkothari.in)
 
 I've spent 13+ years across software engineering, cloud architecture and site reliability. Today I'm a Principal SRE (Consultant) at **Virtasant**, running self-hosted GitHub Enterprise, Artifactory and Jenkins for 2,000+ developers. Before that: **Twilio Segment**, **Apple**, **Oracle** and **TCS**.
 
-### Impact
+### Impact of the work I've done
 
+- An interactive view of health of each system my team owned - helped on-call reduce MTTR by 80%.
+- Pro-active incident investigation with smart runbooks powering AI workflows for incident investigation 
 - **99.99% uptime** for petabyte-scale artifact storage and 300k+ CI pipeline runs a day across 2,000+ build agents
 - **40% lower MTTR** with an AI Slack bot that investigates incidents using internal docs, metrics and logs
 - **$1.2M a year saved** by moving Twilio Segment's observability from Datadog to open source (30M+ active series)
