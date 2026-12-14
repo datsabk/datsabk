@@ -28,7 +28,7 @@ I've spent 13+ years across software engineering, cloud architecture and site re
 | Project | What it is |
 |---|---|
 | [dev-assist](https://github.com/dev-sre-toolset/dev-assist) | SRE utility belt in Go: 15 tools for certificates, JWT and SAML decoding, DNS, CIDR maths and JSON ↔ YAML, as a TUI, a CLI and a self-hostable web UI |
-| [course-labs](https://github.com/datsabk/course-labs) | Hands-on Docker labs for 11 free courses, from Linux and Kubernetes fundamentals to LLMOps, MCP servers and AI-assisted incident response |
+| [course-labs](https://github.com/datsabk/course-labs) | Hands-on Docker labs for 11 [free courses](https://abhishekkothari.in/free-courses/), from Linux and Kubernetes fundamentals to LLMOps, MCP servers and AI-assisted incident response |
 | [mac-doctor](https://github.com/datsabk/mac-doctor) | Cleans up a slow Mac, then explains why it slowed down: memory overcommit, full swap, forgotten Claude Code sessions, low disk |
 | [dvc-tutorial](https://github.com/datsabk/dvc-tutorial) | Companion repo for my DVC tutorial: a 3-stage ML pipeline with metrics and experiments |
 | [terraform-elastic-beanstalk](https://github.com/datsabk/terraform-elastic-beanstalk) | Ready-to-use Terraform for creating AWS Elastic Beanstalk environments |
