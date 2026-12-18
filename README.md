@@ -25,7 +25,7 @@ I've spent 13+ years across software engineering, cloud architecture and site re
 - **Observability:** Prometheus · Grafana · OpenTelemetry · Datadog · Splunk
 - **Config management:** Puppet · Ansible
 - **Languages:** Python · Go · Node.js · Java
-- **AI:** RAG pipelines · agentic automation · LLM evals · Claude Code
+- **AI:** RAG pipelines · Agentic development · LLM evals · Claude Code · AI chatbots
 - **My personal toolkit**: Claude for Coding, Gemini for Research, GrokBot for workflow automation & Ollama with opensource LLM models for building small pet projects 
 
 ### Featured work
