@@ -4,7 +4,7 @@
 
 Website: [https://abhishekkothari.in](https://abhishekkothari.in)
 
-I've spent 13+ years across software engineering, cloud architecture and site reliability. Today I'm a Principal SRE (Consultant) at **Virtasant**, running self-hosted GitHub Enterprise, Artifactory and Jenkins for 2,000+ developers. Before that: **Twilio Segment**, **Apple**, **Oracle** and **TCS**.
+I've spent 13+ years across software engineering, cloud architecture and site reliability. Today I'm a Principal SRE (Consultant) at **Virtasant**, running self-hosted GitHub Enterprise, Artifactory and Jenkins for user bases exceeding 250k users. Before that: **Twilio Segment**, **Apple**, **Oracle** and **TCS**.
 
 ### Impact of the work I've done
 
